@@ -1,0 +1,21 @@
+10th: 87%
+12th: 91%
+BE CGPA: 8.6410th: 87%
+12th: 91%
+BE CGPA: 8.6410th: 87%
+12th: 91%
+BE CGPA: 8.6410th: 87%
+12th: 91%
+BE CGPA: 8.6410th: 87%
+12th: 91%
+BE CGPA: 8.6410th: 87%
+12th: 91%
+BE CGPA: 8.6410th: 87%
+12th: 91%
+BE CGPA: 8.6410th: 87%
+12th: 91%
+BE CGPA: 8.6410th: 87%
+12th: 91%
+BE CGPA: 8.6410th: 87%
+12th: 91%
+BE CGPA: 8.64
